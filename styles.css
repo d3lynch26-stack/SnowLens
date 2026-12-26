@@ -637,3 +637,7 @@ main:focus{outline:none}
 .hero-wm{background:rgba(6,10,14,.72);padding:5px 10px 5px 8px;border-radius:999px;color:#fff}
 .hero-photo::after{background:linear-gradient(180deg, rgba(6,10,14,.45) 0%, rgba(6,10,14,0) 30%, rgba(6,10,14,0) 50%, rgba(6,10,14,.6) 100%)}
 @media(max-width:980px){.nav a,footer a,header .wordmark,footer .wordmark{min-height:44px}}
+
+/* QA mobile polish: show subpage "Back to SnowLens" header link on phones; 404 standalone link tap target */
+@media(max-width:980px){.nav a:only-child{display:inline-flex}}
+@media(max-width:980px){main.legal p>a[href="/"]:only-child{display:inline-flex;align-items:center;min-height:44px}}
