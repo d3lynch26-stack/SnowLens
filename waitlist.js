@@ -19,7 +19,7 @@ document.querySelectorAll('form').forEach(form => {
     const timeout = setTimeout(() => controller.abort(), 15000);
     try {
       const response = await fetch(form.action, {method:'POST', headers:{Accept:'application/json','Content-Type':'application/json'},
-        body:JSON.stringify({email:form.elements.email.value, _gotcha:'', consent:'SnowLens pilot email updates; age 18+; policy 2026-10-31',
+        body:JSON.stringify({email:form.elements.email.value, _gotcha:'', consent:'SnowLens pilot email updates; age 18+; policy 2026-12-26',
           source:form.elements.source ? form.elements.source.value : signupSource,
           skill_level:form.elements.skill_level ? form.elements.skill_level.value : ''}),signal:controller.signal});
       if (!response.ok) throw new Error('Submission was not accepted');
