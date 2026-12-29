@@ -20,6 +20,11 @@
       "source": "/terms",
       "destination": "/terms.html",
       "permanent": true
+    },
+    {
+      "source": "/app-privacy",
+      "destination": "/app-privacy.html",
+      "permanent": true
     }
   ],
   "rewrites": [
