@@ -23,12 +23,12 @@ document.querySelectorAll('form').forEach(form => {
           source:form.elements.source ? form.elements.source.value : signupSource,
           skill_level:form.elements.skill_level ? form.elements.skill_level.value : ''}),signal:controller.signal});
       if (!response.ok) throw new Error('Submission was not accepted');
-      status.textContent = 'Thank you — your request was received. We’ll email you with pilot invites and updates.';
+      status.textContent = 'Thank you. Your request was received. We will email you with pilot invites and updates.';
       form.reset();
       if (form.elements.source) form.elements.source.value = signupSource;
       label.textContent = 'Requested';
     } catch (error) {
-      status.textContent = error.name === 'AbortError' ? 'We couldn’t confirm receipt in time. Please try again or email hello@getsnowlens.com.' : 'We couldn’t confirm your signup. Please try again or email hello@getsnowlens.com.';
+      status.textContent = error.name === 'AbortError' ? 'We could not confirm receipt in time. Please try again or email hello@getsnowlens.com.' : 'We could not confirm your signup. Please try again or email hello@getsnowlens.com.';
       label.textContent = 'Try again'; button.disabled = false;
     } finally { clearTimeout(timeout); }
   });

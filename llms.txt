@@ -1,0 +1,23 @@
+# SnowLens
+
+> SnowLens is an iPhone ski coaching app in development by SnowLens LLC in Maryland, USA. It is a visual ski coaching app for adult skiers who want clearer feedback between runs.
+
+SnowLens is not available to download yet. A small, invite-only iPhone pilot is forming. Seven coaching lessons are prepared, and personalized video feedback is still being tested. The waitlist is free to join and intended for adults 18+. Joining does not guarantee admission, features, a release date, or future pricing.
+
+## Key facts
+
+- Product name: SnowLens
+- Company: SnowLens LLC
+- Location: Maryland, USA
+- Status: In development. Invite-only iPhone pilot. Not publicly released.
+- Audience: Adult skiers 18+ who want to learn to carve better
+- Waitlist: Free to join
+- Contact: hello@getsnowlens.com
+- Website: https://www.getsnowlens.com/
+
+## Pages
+
+- [Home](https://www.getsnowlens.com/): Product overview, FAQ, and waitlist
+- [Website privacy policy](https://www.getsnowlens.com/privacy.html): Privacy practices for the website and waitlist
+- [iPhone app privacy policy](https://www.getsnowlens.com/app-privacy.html): Privacy practices for the SnowLens iPhone app
+- [Website terms](https://www.getsnowlens.com/terms.html): Terms for the website and waitlist
